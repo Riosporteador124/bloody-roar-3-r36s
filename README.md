@@ -4,6 +4,10 @@
 
 **[Descargar Bloody Roar 3 · 21,3 MiB](bloody-roar-3-r36s.zip?raw=true)**
 
+## Rendimiento en R36S
+
+El combate corre fluido a **45–50 FPS**, según las pruebas de Dani en R36S. El rendimiento puede variar según la escena.
+
 ## ISO necesaria
 
 | Edición | Tamaño exacto de la ISO | Carpeta de destino |
@@ -31,11 +35,27 @@ ports/bloodyroar3/gamedata/bloodyroar3.iso
 
 El nombre de la ISO es solo un ejemplo. Conserva el resto de los archivos extraídos del ZIP.
 
-## Controles y partidas
+## Controles de Bloody Roar 3
+
+### Atajos en R36S
 
 - **Cruceta o stick izquierdo** para moverte.
 - **R3** para mostrar u ocultar los FPS.
 - **Select + Start** para salir.
+
+### Acciones del juego
+
+Los símbolos corresponden al [mando original de PS2](https://www.videogamemanual.com/PS2/Bloody%20Roar%203%20%28USA%29.pdf). La asignación de los botones A, B, X e Y de la R36S puede variar según el perfil de controles.
+
+| Botón PS2 | Acción |
+| --- | --- |
+| □ | Puñetazo |
+| × | Patada |
+| ○ | Transformación o ataque de bestia |
+| R1 | Guardia fuerte |
+| Start | Iniciar o pausar |
+
+## Partidas guardadas
 
 Antes de actualizar, guarda una copia de la carpeta `state/` del juego. Las partidas se almacenan en `state/br3.ps2`.
 
