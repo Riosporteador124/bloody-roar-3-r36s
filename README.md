@@ -10,6 +10,17 @@
 
 **Port probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Bloody Roar 3.sh](src/Bloody%20Roar%203.sh)
+
+El lanzador de R9 verifica la ISO, selecciona el modo de dibujo y configura la tarjeta de memoria. Los scripts de compatibilidad detectan el sistema y seleccionan las bibliotecas.
+
+- [portcompat.sh](src/bloodyroar3/compat/portcompat.sh)
+- [portlibs.sh](src/bloodyroar3/compat/portlibs.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Novedades de R9
 
 - Dibujo adaptativo activado de serie. En escenas exigentes, el motor reduce el trabajo de los cuadros intermedios que no llegan a la pantalla para mantener el ritmo del combate.
