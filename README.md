@@ -2,15 +2,33 @@
 
 ![DANI Beast Roar 3 · R36S Port](bloody-roar-3.webp)
 
-**[Descargar Bloody Roar 3 · 21,3 MiB](https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-23/bloody-roar-3-r36s.zip)**
+**[Descargar la versión anterior · 21,3 MiB](https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-23/bloody-roar-3-r36s.zip)**
 
 > **Necesitas tu propia copia original de Bloody Roar 3 para PS2.** Coloca la ISO de tu copia en `ports/bloodyroar3/gamedata/`. El juego y la ISO no están incluidos.
 
 [Ver el lanzamiento en GitHub Releases](https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/tag/r36s-2026-12-23)
 
+**Port probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
+
+## Novedades de R9
+
+> La descarga de R9 está pendiente de publicación. El enlace superior corresponde a la versión anterior.
+
+- Dibujo adaptativo activado de serie. En escenas exigentes, el motor reduce el trabajo de los cuadros intermedios que no llegan a la pantalla para mantener el ritmo del combate.
+- Puedes elegir que se dibujen todos los cuadros. Cierra el juego, crea un archivo vacío llamado `dibujar_todo.txt` en ports/bloodyroar3/ y vuelve a abrirlo. Para recuperar el modo adaptativo, borra ese archivo y reinicia el juego.
+- El lanzador conserva los perfiles de energía de la consola. El contador de FPS empieza oculto en cada sesión. Pulsa R3 para verlo.
+- La revisión R9 (a041fdab) usa SDL2 y OpenGL ES 3 en Linux ARM64. Incluye la recompilación estática del ejecutable y de 68 programas vectoriales de PS2, 60 de VU1 y 8 de VU0.
+- El ZIP ocupa 7,5 MiB, frente a los 21,3 MiB de la versión anterior.
+
+## Actualizar sin perder partidas
+
+1. Sal con Select + Start y guarda una copia de bloodyroar3/gamedata/ y bloodyroar3/state/ en tu PC. La tarjeta de memoria está en state/br3.ps2.
+2. Extrae el nuevo ZIP dentro de ports/. Combina las carpetas y reemplaza los archivos del adaptador. Conserva tu ISO y tus partidas.
+3. Abre Bloody Roar 3 desde Ports. Si la ISO sigue intacta, el lanzador reutiliza la verificación anterior.
+
 ## Rendimiento en R36S
 
-El combate corre fluido a **45–50 FPS**, según las pruebas de Dani en R36S. El rendimiento puede variar según la escena.
+El objetivo NTSC es mantener la simulación a 59,94 pasos por segundo. R3 muestra los fotogramas que llegan a la pantalla. En las pruebas anteriores de Dani se registraron 45–50 FPS en combate. El rendimiento puede variar y puede haber cortes de audio.
 
 ## ISO necesaria
 
@@ -20,7 +38,7 @@ El combate corre fluido a **45–50 FPS**, según las pruebas de Dani en R36S. E
 
 Versión experimental. Se omiten los vídeos de inicio. Durante los combates puede haber ralentizaciones, cortes de audio o errores gráficos.
 
-Adaptador de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES. El lanzador verifica la ISO directamente, sin conversión.
+Adaptador de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES 3. El lanzador verifica la ISO directamente, sin conversión.
 
 ## Cómo instalar Bloody Roar 3 en R36S
 
