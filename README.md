@@ -1,16 +1,23 @@
-# Bloody Roar 3 · R36S
+<h1 align="center">Bloody Roar 3</h1>
+<p align="center"><strong>Port por Dani · R36S</strong><br>PS2 · R9 · En pruebas · ≈ 47,5 FPS estimados</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/tag/r36s-2026-12-24"><img src="bloody-roar-3.webp" width="760" alt="DANI Beast Roar 3 · R36S Port"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-24/bloody-roar-3-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#cómo-instalar-bloody-roar-3-en-r36s">Instalación</a> · <a href="#controles-de-bloody-roar-3">Controles</a> · <a href="#si-el-juego-no-arranca">Ayuda</a> · <a href="https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/tag/r36s-2026-12-24">Ver release</a></p>
 
-![DANI Beast Roar 3 · R36S Port](bloody-roar-3.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**[Descargar Bloody Roar 3 · R9 · 7,5 MiB](https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-24/bloody-roar-3-r36s.zip)**
+ZIP · 7,5 MiB
 
 > **Necesitas tu propia copia original de Bloody Roar 3 para PS2.** Coloca la ISO de tu copia en `ports/bloodyroar3/gamedata/`. El juego y la ISO no están incluidos.
 
-[Ver el lanzamiento en GitHub Releases](https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/tag/r36s-2026-12-24)
-
 **Port probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
 
-## Código del adaptador
+## Código del port
 
 [Explorar el código en GitHub](src/) · [Bloody Roar 3.sh](src/Bloody%20Roar%203.sh)
 
@@ -32,7 +39,7 @@ La carpeta `src/` reúne los archivos de código disponibles en el paquete de di
 ## Actualizar sin perder partidas
 
 1. Sal con Select + Start y guarda una copia de bloodyroar3/gamedata/ y bloodyroar3/state/ en tu PC. La tarjeta de memoria está en state/br3.ps2.
-2. Extrae el nuevo ZIP dentro de ports/. Combina las carpetas y reemplaza los archivos del adaptador. Conserva tu ISO y tus partidas.
+2. Extrae el nuevo ZIP dentro de ports/. Combina las carpetas y reemplaza los archivos del port. Conserva tu ISO y tus partidas.
 3. Abre Bloody Roar 3 desde Ports. Si la ISO sigue intacta, el lanzador reutiliza la verificación anterior.
 
 ## Rendimiento en R36S
@@ -47,7 +54,7 @@ El objetivo NTSC es mantener la simulación a 59,94 pasos por segundo. R3 muestr
 
 Versión experimental. Se omiten los vídeos de inicio. Durante los combates puede haber ralentizaciones, cortes de audio o errores gráficos.
 
-Adaptador de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES 3. El lanzador verifica la ISO directamente, sin conversión.
+Port de PS2 por Dani para Linux ARM64 con SDL2 y OpenGL ES 3. El lanzador verifica la ISO directamente, sin conversión.
 
 ## Cómo instalar Bloody Roar 3 en R36S
 
@@ -95,3 +102,7 @@ Antes de actualizar, guarda una copia de la carpeta `state/` del juego. Las part
 Consulta `logs/ports.log` dentro de la carpeta del juego. Comprueba el tamaño y el SHA-256 de la ISO con `VERSION REQUERIDA.txt`. Para comprobar el ZIP descargado, usa [SHA256SUMS.txt](https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-24/SHA256SUMS.txt).
 
 Los créditos y avisos de terceros se encuentran en `compat/THIRD_PARTY.md`, `compat/COPYING.txt` y `compat/PS2-RUNTIME-LICENSE.txt` dentro del paquete.
+
+## Créditos y licencias
+
+Port para Linux ARM por **Dani**. Los derechos del juego y sus recursos corresponden a sus autores. Cada componente de terceros conserva su licencia. Consulta los avisos incluidos en la descarga.
